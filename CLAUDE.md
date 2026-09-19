@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Personal portfolio for Uchhas Dewan, hosted on GitHub Pages at `https://uchhasdewan1847.github.io`. Static site — no build step, no package manager. Every push to `main` auto-deploys via GitHub Actions.
+Personal portfolio for Uchhas Dewan, hosted on GitHub Pages at `https://uchhasdewan1847.github.io`. Static site — no build step, no package manager. Every push to `main` auto-deploys via GitHub Pages (no workflow file in this repo — Pages is configured to deploy directly from the branch).
 
 ## Local Development
 
@@ -18,23 +18,17 @@ Then open `http://localhost:5500` in a browser.
 
 ## Git Remote
 
-Uses **HTTPS** (not SSH):
-
-```bash
-git remote set-url origin https://github.com/UchhasDewan1847/UchhasDewan1847.github.io.git
-```
-
-Push with `git push origin main`. If credentials aren't cached, run `git push` in macOS Terminal.app (not VS Code terminal) to get the credential prompt.
+Uses **SSH**: `git@github.com:UchhasDewan1847/UchhasDewan1847.github.io.git`. Push with `git push origin main`.
 
 ## Architecture
 
 One shared stylesheet (`css/styles.css`) and one shared script (`js/scripts.js`) used by all pages. No framework, no bundler.
 
 **Pages:**
-- `index.html` — main portfolio (hero, about, projects teaser, experience, skills, education, tests, publications, cert teaser, books teaser)
+- `index.html` — main portfolio (hero, about, projects teaser, experience, skills, education, societies, tests, publications, cert teaser, books teaser)
 - `certificates.html` — dedicated certificates page with filter tabs
 - `projects.html` — dedicated projects page with filter tabs
-- `books.html` — dedicated books page with filter tabs (Favorites / Currently Reading / Completed). Cards currently hold placeholder titles/authors marked with `<!-- PLACEHOLDER -->` comments — replace as real books are added
+- `books.html` — dedicated books page with filter tabs (Favorites / Currently Reading / Completed)
 
 **`js/scripts.js` sections (order matters — each guarded for the page it applies to):**
 1. Dark mode toggle (localStorage, applies to all pages)
@@ -79,6 +73,8 @@ resources/
     Coursera_pics/*.jpg                      — certificate screenshots (case-sensitive: capital C)
     extraCurricular/*.jpeg                   — extracurricular cert photos
     seminer/*.jpg                            — workshop/seminar certificate photos
+  medal/                                     — award medal photos, each in three sizes: `NameN.jpeg` (original), `NameN-full.jpeg` (lightbox link target), `NameN-web.jpeg` (displayed thumbnail)
+  Campus/                                    — UCD campus life photos (e.g. UCDpictrue1.jpeg, used in the Societies & Campus Life section)
   books/                                     — not yet created; convention for future book cover images
 ```
 
@@ -89,5 +85,7 @@ Filenames with special characters (`(`, `,`) must be URL-encoded in HTML `src`/`
 
 - **Name:** Uchhas Dewan
 - **Email:** uchhasdewan47@gmail.com
-- **Current role:** Software Engineer at SuffixIt Ltd (Jan 2025–Present)
+- **Current status:** MSc in Advanced AI student at University College Dublin (UCD), Dublin, Ireland (Sept 2026–Present)
+- **Prior role:** Software Engineer at SuffixIt Ltd, Dhaka, Bangladesh (Jan 2025–Aug 2026; ~3 years total incl. Junior/Intern stints)
+- **Target roles:** ML Engineering, AI Engineering, MLOps
 - **CV:** `resources/CV/Updated_CV.pdf`

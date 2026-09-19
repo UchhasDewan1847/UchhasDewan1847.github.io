@@ -42,10 +42,9 @@ if (fontToggle) {
 // ==================== Typing Effect ====================
 const roles = [
   'Software Engineer',
-  'Backend Developer',
-  'Spring Boot Specialist',
-  'AI Enthusiast',
-  'System Design Nerd',
+  'ML Engineer',
+  'AI Engineer',
+  'MLOps Engineer',
 ];
 
 const typedEl = document.getElementById('typed-text');

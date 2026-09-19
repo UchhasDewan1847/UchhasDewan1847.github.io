@@ -37,10 +37,10 @@
     </div>
 
     <div class="cert-filters reveal">
-      <button class="proj-filter-btn cert-filter-btn active" data-filter="all">All <span class="cert-count">3</span></button>
+      <button class="proj-filter-btn cert-filter-btn active" data-filter="all">All <span class="cert-count">4</span></button>
       <button class="proj-filter-btn cert-filter-btn" data-filter="professional">Professional <span class="cert-count">1</span></button>
       <button class="proj-filter-btn cert-filter-btn" data-filter="academic">Academic <span class="cert-count">1</span></button>
-      <button class="proj-filter-btn cert-filter-btn" data-filter="ai">AI / Research <span class="cert-count">1</span></button>
+      <button class="proj-filter-btn cert-filter-btn" data-filter="ai">AI / Research <span class="cert-count">2</span></button>
     </div>
 
     <div class="proj-grid">
@@ -49,7 +49,7 @@
       <div class="proj-card reveal" data-category="professional">
         <div class="proj-card-top">
           <span class="proj-badge proj-badge-professional">Professional</span>
-          <span class="proj-period"><i class="fas fa-calendar-alt"></i> Jan 2024 &ndash; Present</span>
+          <span class="proj-period"><i class="fas fa-calendar-alt"></i> Jan 2024 &ndash; Aug 2026</span>
         </div>
 
         <h3>Marketing and Sales System</h3>
@@ -95,6 +95,16 @@
           <span class="period">BSc Thesis Project</span>
         </p>
 
+        <a href="https://doi.org/10.1109/ICDECS59733.2023.10503104" target="_blank" class="paper-shot" title="View on IEEE Xplore">
+          <span class="paper-shot-bar">
+            <span class="paper-shot-dot paper-shot-dot-red"></span>
+            <span class="paper-shot-dot paper-shot-dot-yellow"></span>
+            <span class="paper-shot-dot paper-shot-dot-green"></span>
+            <span class="paper-shot-url"><i class="fas fa-lock"></i> ieeexplore.ieee.org</span>
+          </span>
+          <img src="resources/conference_paper-web.jpg" alt="IEEE Xplore listing for the Privilege conference paper" loading="lazy" />
+        </a>
+
         <div>
           <ul>
             <li>Designed an ML-integrated mobile application for transport passenger safety and emergency assistance.</li>
@@ -118,6 +128,46 @@
         <div class="proj-card-links">
           <a href="https://doi.org/10.1109/ICDECS59733.2023.10503104" target="_blank" class="proj-link">
             <i class="fas fa-file-alt"></i> Read IEEE Paper &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- ===== OJHA PAATH SIGI ===== -->
+      <div class="proj-card reveal" data-category="ai">
+        <div class="proj-card-top">
+          <span class="proj-badge proj-badge-ai">AI / Research</span>
+          <span class="proj-period"><i class="fas fa-calendar-alt"></i> Jul 2026 &ndash; Present</span>
+        </div>
+
+        <h3>Ojha Paath Sigi &mdash; Chakma Script Learning App</h3>
+
+        <p class="proj-meta">
+          <span class="org">Independent Project</span>
+          <span class="period">Flutter / On-Device ML</span>
+        </p>
+
+        <div>
+          <ul>
+            <li>Built a Flutter app (Android &amp; iOS) that teaches the Chakma script by having users draw a target letter on a canvas, judged against it by on-device ONNX MobileNetV2 classifiers.</li>
+            <li>Trained and iterated separate models for consonants, numbers, and vowels, empirically validating an ImageNet-normalization preprocessing pipeline for reliable inference.</li>
+            <li>Designed three practice modes (Trace, Copy, Memory) with a progression-lock system, mastery badges, daily streaks, and a GitHub-style activity heatmap.</li>
+            <li>Generated a shareable PDF completion certificate embedding a custom Chakma font, and added scheduled daily practice-reminder notifications.</li>
+          </ul>
+        </div>
+
+        <div class="proj-tech-row">
+          <span class="proj-tech-tag">Flutter</span>
+          <span class="proj-tech-tag">Dart</span>
+          <span class="proj-tech-tag">ONNX Runtime</span>
+          <span class="proj-tech-tag">Machine Learning</span>
+          <span class="proj-tech-tag">Computer Vision</span>
+          <span class="proj-tech-tag">Android</span>
+          <span class="proj-tech-tag">iOS</span>
+        </div>
+
+        <div class="proj-card-links">
+          <a href="https://github.com/UchhasDewan1847/chakma_letter_recognition" target="_blank" class="proj-link">
+            <i class="fab fa-github"></i> View on GitHub &rarr;
           </a>
         </div>
       </div>
