@@ -39,41 +39,6 @@ if (fontToggle) {
   });
 }
 
-// ==================== Typing Effect ====================
-const roles = [
-  'Software Engineer',
-  'ML Engineer',
-  'AI Engineer',
-  'MLOps Engineer',
-];
-
-const typedEl = document.getElementById('typed-text');
-if (typedEl) {
-  let roleIndex = 0, charIndex = 0, isDeleting = false;
-
-  function type() {
-    const current = roles[roleIndex];
-    typedEl.textContent = isDeleting
-      ? current.slice(0, --charIndex)
-      : current.slice(0, ++charIndex);
-
-    let delay = isDeleting ? 55 : 95;
-
-    if (!isDeleting && charIndex === current.length) {
-      delay = 1800;
-      isDeleting = true;
-    } else if (isDeleting && charIndex === 0) {
-      isDeleting = false;
-      roleIndex = (roleIndex + 1) % roles.length;
-      delay = 400;
-    }
-
-    setTimeout(type, delay);
-  }
-
-  type();
-}
-
 // ==================== Scroll Reveal ====================
 const revealEls = document.querySelectorAll('.reveal');
 
@@ -99,11 +64,6 @@ if (filterBtns.length) {
   // Only run cert-specific logic when cert cards actually exist on this page.
   // (projects.html reuses .cert-filter-btn for styling but has no .cert-card-v2)
   if (allCards.length) {
-    // Cache count for the main-page stat (rounded down to nearest 5)
-    const rounded = Math.floor(allCards.length / 5) * 5;
-    localStorage.setItem('certCount', String(allCards.length));
-    localStorage.setItem('certCountRounded', String(rounded));
-
     // Keep cert-page header description in sync
     const certDesc = document.querySelector('.cert-page-header p');
     if (certDesc) {
@@ -190,43 +150,6 @@ if (bookFilterBtns.length) {
       });
     });
   });
-}
-
-// ==================== Stat Counters ====================
-// Sync the cert stat on index.html from the cached count (set when certificates.html is visited).
-// Falls back to the hardcoded data-target if localStorage is empty.
-const certStatEl = document.getElementById('cert-stat');
-if (certStatEl) {
-  const stored = localStorage.getItem('certCountRounded');
-  if (stored && parseInt(stored) > 0) {
-    certStatEl.dataset.target = stored;
-    certStatEl.dataset.suffix = '+';
-    certStatEl.textContent = '0+';
-  }
-}
-
-const statNumbers = document.querySelectorAll('.stat-number');
-if (statNumbers.length) {
-  const statObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting && !entry.target.dataset.counted) {
-        entry.target.dataset.counted = 'true';
-        const target = parseInt(entry.target.dataset.target);
-        const suffix = entry.target.dataset.suffix || '';
-        const start = performance.now();
-        const duration = 1400;
-        const tick = (now) => {
-          const progress = Math.min((now - start) / duration, 1);
-          const eased = 1 - Math.pow(1 - progress, 3);
-          entry.target.textContent = Math.floor(eased * target) + suffix;
-          if (progress < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-      }
-    });
-  }, { threshold: 0.5 });
-
-  statNumbers.forEach(el => statObserver.observe(el));
 }
 
 // ==================== Active Nav on Scroll ====================

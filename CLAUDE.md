@@ -25,7 +25,7 @@ Uses **SSH**: `git@github.com:UchhasDewan1847/UchhasDewan1847.github.io.git`. Pu
 One shared stylesheet (`css/styles.css`) and one shared script (`js/scripts.js`) used by all pages. No framework, no bundler.
 
 **Pages:**
-- `index.html` — main portfolio (hero, about, projects teaser, experience, skills, education, societies, tests, publications, cert teaser, books teaser)
+- `index.html` — main portfolio (hero, about, projects, experience, skills, education, contact, cert teaser, books teaser, societies one-liner)
 - `certificates.html` — dedicated certificates page with filter tabs
 - `projects.html` — dedicated projects page with filter tabs
 - `books.html` — dedicated books page with filter tabs (Favorites / Currently Reading / Completed)
@@ -33,13 +33,11 @@ One shared stylesheet (`css/styles.css`) and one shared script (`js/scripts.js`)
 **`js/scripts.js` sections (order matters — each guarded for the page it applies to):**
 1. Dark mode toggle (localStorage, applies to all pages)
 2. Font size toggle — guarded with `if (fontToggle)`; cycles `normal → large → xl` via `data-font` on `<html>`, persisted in localStorage
-3. Typing effect — guarded with `if (typedEl)` since `#typed-text` only exists on `index.html`
-4. Scroll reveal — `IntersectionObserver` on `.reveal` elements, adds `.visible` class
-5. Certificate filters — `if (filterBtns.length)`, toggles `.hidden` on `.cert-card-v2`. Also recomputes the total cert count and caches it in `localStorage` (`certCount`, `certCountRounded`, rounded down to nearest 5) so `index.html` can read it
-6. Project filters — `if (projFilterBtns.length)`, toggles `.hidden` on `.proj-card`
-7. Book filters — `if (bookFilterBtns.length)`, toggles `.hidden` on `.book-card`
-8. Stat counters — `if (statNumbers.length)`, animates `.stat-number[data-target]` on scroll. The `#cert-stat` counter on `index.html` overrides its `data-target` from the `certCountRounded` value cached by step 5 if present, else falls back to the hardcoded value in the HTML — so the homepage stat only reflects an accurate count after `certificates.html` has been visited at least once in that browser
-9. Active nav highlight — `IntersectionObserver` on `section[id]`, only meaningful on `index.html`
+3. Scroll reveal — `IntersectionObserver` on `.reveal` elements, adds `.visible` class
+4. Certificate filters — `if (filterBtns.length)`, toggles `.hidden` on `.cert-card-v2`
+5. Project filters — `if (projFilterBtns.length)`, toggles `.hidden` on `.proj-card`
+6. Book filters — `if (bookFilterBtns.length)`, toggles `.hidden` on `.book-card`
+7. Active nav highlight — `IntersectionObserver` on `section[id]`, only meaningful on `index.html`
 
 **Key CSS patterns:**
 - Theme variables on `:root` and `[data-theme="dark"]` — all colors go through variables, never hardcoded
@@ -62,11 +60,17 @@ All loaded in `<head>` of each page that needs them:
 
 `certificates.html` and `projects.html` do **not** include devicon (not needed there).
 
+## Favicon and Social Previews
+
+`favicon.svg` (repo root) is a generated placeholder: `#007acc` rounded square with white "UD" initials, linked via `<link rel="icon" type="image/svg+xml" href="favicon.svg" />` in every page's `<head>`.
+
+Every page's `<head>` also carries a meta description and `og:type`/`og:title`/`og:description`/`og:url`/`twitter:card` tags for link previews. There is no `og:image` yet — the only candidate photo (`resources/coverpic.jpeg`) is a tight portrait crop that center-crops badly to the 1200×630 og:image ratio (cuts off the face). Add `og:image` once a proper landscape banner exists.
+
 ## Resources Layout
 
 ```
 resources/
-  CV/Updated_CV.pdf                          — downloadable CV (linked from hero)
+  CV/Uchhas_Dewan_CV.pdf                     — downloadable CV (linked from hero)
   coverpic.jpeg                              — hero cover photo (referenced in CSS, not HTML); portrait 2:3 source, cropped via background-position
   propicJun26.jpeg, propicjul26.jpeg         — earlier hero photos, no longer referenced; safe to delete
   certificates/
@@ -74,7 +78,7 @@ resources/
     extraCurricular/*.jpeg                   — extracurricular cert photos
     seminer/*.jpg                            — workshop/seminar certificate photos
   medal/                                     — award medal photos, each in three sizes: `NameN.jpeg` (original), `NameN-full.jpeg` (lightbox link target), `NameN-web.jpeg` (displayed thumbnail)
-  Campus/                                    — UCD campus life photos (e.g. UCDpictrue1.jpeg, used in the Societies & Campus Life section)
+  Campus/                                    — UCD campus life photos (e.g. UCDpictrue1.jpeg); no longer referenced since the Societies section was condensed to one line — safe to delete
   books/                                     — not yet created; convention for future book cover images
 ```
 
@@ -88,4 +92,4 @@ Filenames with special characters (`(`, `,`) must be URL-encoded in HTML `src`/`
 - **Current status:** MSc in Advanced AI student at University College Dublin (UCD), Dublin, Ireland (Sept 2026–Present)
 - **Prior role:** Software Engineer at SuffixIt Ltd, Dhaka, Bangladesh (Jan 2025–Aug 2026; ~3 years total incl. Junior/Intern stints)
 - **Target roles:** ML Engineering, AI Engineering, MLOps
-- **CV:** `resources/CV/Updated_CV.pdf`
+- **CV:** `resources/CV/Uchhas_Dewan_CV.pdf`

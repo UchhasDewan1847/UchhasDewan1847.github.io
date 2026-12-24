@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Uchhas Dewan | Portfolio</title>
+  <title>Uchhas Dewan | Backend and AI Engineer, Dublin</title>
+  <meta name="description" content="Software engineer with nearly 3 years of Java and Spring Boot experience, studying MSc Advanced AI at UCD. Projects in computer vision and backend systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Uchhas Dewan | Backend and AI Engineer, Dublin" />
+  <meta property="og:description" content="Software engineer with nearly 3 years of Java and Spring Boot experience, studying MSc Advanced AI at UCD. Projects in computer vision and backend systems." />
+  <meta property="og:url" content="https://uchhasdewan1847.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
@@ -15,16 +22,11 @@
 
   <nav class="top-nav" id="top-nav">
     <div class="nav-links">
-      <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
-      <a href="#societies">Societies</a>
-      <a href="#tests">Tests</a>
-      <a href="#publications">Publications</a>
-      <a href="certificates.html">Certificates</a>
-      <a href="books.html">Favourite Books</a>
+      <a href="#contact">Contact</a>
     </div>
     <div class="nav-actions">
       <button class="font-toggle" id="font-toggle" title="Increase font size">A</button>
@@ -37,17 +39,16 @@
   <header class="hero-header">
     <div class="hero-inner">
       <div class="hero-content">
+        <div class="status-badge"><span class="status-dot"></span> Open to Summer 2027 roles &middot; Dublin, Ireland</div>
         <h1>Uchhas Dewan</h1>
-        <p class="subtitle"><span id="typed-text"></span><span class="typing-cursor"></span></p>
-        <p class="location">MSc in Advanced AI, University College Dublin &mdash; Dublin, Ireland</p>
+        <p class="subtitle">Backend engineer building AI systems</p>
+        <p class="hero-description">Nearly 3 years of Java and Spring Boot. Now studying MSc Advanced AI at University College Dublin. Looking for a summer 2027 internship, and graduate roles in Ireland after I finish my MSc in 2027.</p>
         <div class="social-links">
-          <a href="mailto:uchhasdewan47@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-          <a href="https://www.facebook.com/uchhasdewan/" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
-          <a href="https://x.com/DewanUchhas" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/in/uchhas-dewan13" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-          <a href="https://github.com/UchhasDewan1847" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:uchhasdewan47@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/uchhas-dewan13" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/UchhasDewan1847" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
         </div>
-        <a href="resources/CV/Updated_CV.pdf" download class="cv-btn">
+        <a href="resources/CV/Uchhas_Dewan_CV.pdf" download class="cv-btn">
           <i class="fas fa-download"></i> Download CV
         </a>
       </div>
@@ -59,41 +60,25 @@
 
   <div class="content-wrap">
 
-    <!-- Stats Bar -->
-    <div class="stats-bar">
-      <div class="stat-item reveal">
-        <span class="stat-number" data-target="2" data-suffix="+">0+</span>
-        <span class="stat-label">Years Experience</span>
-      </div>
-      <div class="stat-item reveal">
-        <span class="stat-number" id="cert-stat" data-target="20" data-suffix="+">0+</span>
-        <span class="stat-label">Certificates</span>
-      </div>
-      <div class="stat-item reveal">
-        <span class="stat-number" data-target="10" data-suffix="+">0+</span>
-        <span class="stat-label">Technologies</span>
-      </div>
-      <div class="stat-item reveal">
-        <span class="stat-number" data-target="1" data-suffix="">0</span>
-        <span class="stat-label">IEEE Publication</span>
-      </div>
-    </div>
-
     <section id="about" class="section reveal">
       <h2>About Me</h2>
       <p>
-        After working as a <strong>software engineer</strong> for almost <strong>3 years</strong> &mdash; building scalable, maintainable backend systems with <strong>Java</strong> and the <strong>Spring ecosystem</strong>, including <em>Spring Boot</em>, <em>Spring Security</em>, and <em>Spring Data JPA</em> &mdash; I'm now pursuing an <strong>MSc in Advanced AI</strong> at <strong>University College Dublin (UCD)</strong>, studying in the presence of brilliant faculty and equally driven fellow course mates.
-      </p>
-      <p>
-        My focus now is on building <strong>optimized AI models</strong> for specific real-world solutions and integrating them into <strong>intelligent systems</strong> &mdash; including how <strong>LLMs</strong> can be embedded into larger applications, along with the practicalities of <strong>AI model deployment</strong> at scale.
-      </p>
-      <p>
-        I'm working toward roles in <strong>ML Engineering</strong>, <strong>AI Engineering</strong>, and <strong>MLOps</strong> &mdash; connecting the solid backend engineering foundation I've built with the applied AI systems I'm studying now.
+        After nearly <strong>3 years</strong> as a <strong>software engineer</strong> building backend systems with <strong>Java</strong> and <strong>Spring Boot</strong>, I'm now pursuing an <strong>MSc in Advanced AI</strong> at <strong>University College Dublin</strong>. My focus is on deploying <strong>AI models</strong> and integrating <strong>LLMs</strong> into production systems &mdash; connecting that backend foundation with the applied AI I'm studying now.
       </p>
     </section>
 
     <section id="projects" class="section">
       <h2>Projects</h2>
+      <div class="project-card reveal">
+        <h3>Ojha Paath Sigi: Learn to Write the Chakma Script</h3>
+        <p><em>Independent Project &nbsp;|&nbsp; Jul 2026 &ndash; Present</em></p>
+        <ul>
+          <li>A mobile app that recognises Chakma characters as you draw them.</li>
+          <li>Three MobileNetV2 models cover 46 consonants, vowels and digits, and run entirely on the phone with ONNX Runtime.</li>
+        </ul>
+        <p><em>Flutter &middot; PyTorch &middot; ONNX Runtime &middot; Computer vision</em></p>
+        <a href="https://github.com/UchhasDewan1847/chakma_letter_recognition" target="_blank" rel="noopener">View code &rarr;</a>
+      </div>
       <div class="project-card reveal">
         <h3>Marketing and Sales System</h3>
         <p><em>Software Engineer &nbsp;|&nbsp; SuffixIt Ltd &nbsp;|&nbsp; Jan 2024 &ndash; Aug 2026</em></p>
@@ -104,20 +89,11 @@
         </ul>
       </div>
       <div class="project-card reveal">
-        <h3>Passenger Safety Assistance App</h3>
-        <p><em>Thesis Project &nbsp;|&nbsp; CUET &nbsp;|&nbsp; Jan 2023 &ndash; Jul 2023</em></p>
+        <h3>Privilege: Passenger Safety App</h3>
+        <p><em>BSc Thesis &nbsp;|&nbsp; CUET &nbsp;|&nbsp; Jan 2023 &ndash; Jul 2023</em></p>
         <ul>
-          <li>Designed an ML-integrated mobile application for transport passenger safety.</li>
-          <li>Implemented emergency features and real-time driver behavior analysis.</li>
-          <li>Research published at IEEE ICDECS 2024, Bangalore, India.</li>
-        </ul>
-      </div>
-      <div class="project-card reveal">
-        <h3>Ojha Paath Sigi &mdash; Chakma Script Learning App</h3>
-        <p><em>Independent Project &nbsp;|&nbsp; Flutter / On-Device ML &nbsp;|&nbsp; Jul 2026 &ndash; Present</em></p>
-        <ul>
-          <li>Built a Flutter app that teaches the Chakma script via a draw-and-check canvas judged by on-device ONNX classifiers.</li>
-          <li>Added practice modes, mastery badges, daily streaks, and a PDF completion certificate.</li>
+          <li>Designed a mobile app that uses machine learning to analyse driver behaviour and flag suspicious activity, with emergency assistance features.</li>
+          <li>Co-authored the resulting paper, presented at IEEE ICDECS 2024. <a href="https://doi.org/10.1109/ICDECS59733.2023.10503104" target="_blank" rel="noopener">Read the paper &rarr;</a></li>
         </ul>
       </div>
       <div class="project-card reveal">
@@ -143,10 +119,10 @@
               <span class="period">Jan 2025 &ndash; Aug 2026 &nbsp;&middot;&nbsp; Dhaka, Bangladesh</span>
             </p>
             <ul>
-              <li>Designing and implementing backend software with appropriate architectures for seamless user experience.</li>
-              <li>Building new projects and designing system architectures following requirement analysis.</li>
-              <li>Collaborating and leading team members to achieve objectives within deadlines.</li>
-              <li>Mentoring junior developers to adjust with the work environment and contribute on future tasks.</li>
+              <li>Designed and built Java and Spring Boot microservices for a marketing and sales platform used by active clients, covering campaigns, discounts and reporting.</li>
+              <li>Turned client-specific sales rules into dynamic discount and product logic, working from requirements through to system design.</li>
+              <li>Worked with frontend and mobile teams to deliver REST API integrations.</li>
+              <li>Mentored junior developers on the codebase, development practices and project requirements.</li>
             </ul>
           </div>
         </div>
@@ -159,22 +135,21 @@
               <span class="period">Jan 2024 &ndash; Dec 2024 &nbsp;&middot;&nbsp; Dhaka, Bangladesh</span>
             </p>
             <ul>
-              <li>Developed and maintained backend services tailored to client needs.</li>
-              <li>Contributed to production-level Spring Boot applications in a collaborative team environment.</li>
+              <li>Developed and maintained Spring Boot backend services in production, tailored to client needs.</li>
+              <li>Resolved development issues with the team to deliver features to deadline.</li>
             </ul>
           </div>
         </div>
         <div class="timeline-item reveal">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <h3>Intern Software Engineer</h3>
+            <h3>Software Engineering Intern</h3>
             <p class="timeline-meta">
               <span class="company">SuffixIt Ltd</span>
               <span class="period">Oct 2023 &ndash; Dec 2023 &nbsp;&middot;&nbsp; Dhaka, Bangladesh</span>
             </p>
             <ul>
-              <li>Took part in production-level Spring Boot application development in a professional environment.</li>
-              <li>Participated in meetings to understand business workflow and overall system architecture.</li>
+              <li>Contributed to production Spring Boot development and joined technical and business discussions to clarify requirements.</li>
             </ul>
           </div>
         </div>
@@ -243,18 +218,6 @@
           <span>PyTorch</span>
         </div>
         <div class="tech-icon-item">
-          <i class="devicon-jupyter-plain colored"></i>
-          <span>Jupyter</span>
-        </div>
-        <div class="tech-icon-item">
-          <i class="devicon-vscode-plain colored"></i>
-          <span>VS Code</span>
-        </div>
-        <div class="tech-icon-item">
-          <i class="devicon-androidstudio-plain colored"></i>
-          <span>Android Studio</span>
-        </div>
-        <div class="tech-icon-item">
           <i class="devicon-postman-plain colored"></i>
           <span>Postman</span>
         </div>
@@ -280,15 +243,6 @@
           <span class="skill-tag">Deep Learning</span>
         </div>
       </div>
-
-      <div class="skill-category reveal">
-        <strong>Soft Skills</strong>
-        <div class="skill-tags">
-          <span class="skill-tag">Problem-solving</span>
-          <span class="skill-tag">Teamwork</span>
-          <span class="skill-tag">Adaptability</span>
-        </div>
-      </div>
     </section>
 
     <section id="education" class="section">
@@ -303,8 +257,7 @@
               <span class="period">Sept 2026 &ndash; Present &nbsp;&middot;&nbsp; Dublin, Ireland</span>
             </p>
             <ul>
-              <li>Studying alongside brilliant faculty and equally driven fellow course mates.</li>
-              <li>Focus on building optimized AI models for specific real-world solutions and integrating them into intelligent systems, including LLM integration and AI model deployment.</li>
+              <li>Focus on deploying AI models and integrating large language models into software systems.</li>
             </ul>
           </div>
         </div>
@@ -323,143 +276,18 @@
             </ul>
           </div>
         </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <h3>Higher Secondary Certificate (HSC)</h3>
-            <p class="timeline-meta">
-              <span class="company">Sylhet Cadet College</span>
-              <span class="period">Passed 2017 &nbsp;&middot;&nbsp; GPA: 5.00 / 5.00</span>
-            </p>
-            <ul>
-              <li>Science stream &mdash; awarded government stipend for outstanding national board exam results</li>
-            </ul>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <h3>Secondary School Certificate (SSC)</h3>
-            <p class="timeline-meta">
-              <span class="company">Sylhet Cadet College</span>
-              <span class="period">Passed 2015 &nbsp;&middot;&nbsp; GPA: 5.00 / 5.00</span>
-            </p>
-            <ul>
-              <li>Science stream &mdash; awarded government stipend for two consecutive years for outstanding board results</li>
-            </ul>
-          </div>
-        </div>
       </div>
     </section>
 
-    <section id="societies" class="section">
-      <h2>Societies &amp; Campus Life</h2>
-      <div class="society-intro reveal">
-        <img src="resources/Campus/UCDpictrue1.jpeg" alt="Uchhas Dewan at the UCD campus sign" class="society-photo" />
-        <p>
-          Beyond coursework, I'm an active member of the UCD student community &mdash; I've joined the <strong>Film Society</strong>, <strong>Electrical &amp; Electronic Engineering Society</strong>, <strong>Japan Society</strong>, and <strong>International Student Society</strong> to take part in their events and build connections across campus.
-        </p>
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p class="contact-intro">Open to a summer 2027 internship, and to graduate backend/AI engineering roles in Ireland after I finish my MSc in 2027.</p>
+      <div class="social-links">
+        <a href="mailto:uchhasdewan47@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/uchhas-dewan13" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/UchhasDewan1847" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
       </div>
-      <div class="society-grid">
-        <div class="society-card reveal">
-          <i class="fas fa-film"></i>
-          <h3>Film Society</h3>
-          <span class="society-role">Member</span>
-        </div>
-        <div class="society-card reveal">
-          <i class="fas fa-bolt"></i>
-          <h3>Electrical &amp; Electronic Engineering Society</h3>
-          <span class="society-role">Member</span>
-        </div>
-        <div class="society-card reveal">
-          <i class="fas fa-torii-gate"></i>
-          <h3>Japan Society</h3>
-          <span class="society-role">Member</span>
-        </div>
-        <div class="society-card reveal">
-          <i class="fas fa-earth-americas"></i>
-          <h3>International Student Society</h3>
-          <span class="society-role">Member</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="tests" class="section">
-      <h2>Standardised Tests</h2>
-      <div class="test-cards">
-
-        <!-- IELTS -->
-        <div class="test-card reveal">
-          <div class="test-card-header">
-            <div>
-              <div><span class="test-brand-logo ielts-logo">IELTS</span></div>
-              <div class="test-card-name">Academic</div>
-              <div class="test-card-date"><i class="fas fa-calendar-alt"></i> Nov 29, 2024</div>
-            </div>
-            <span class="test-validity">Valid until Nov 2026</span>
-          </div>
-          <div class="test-overall">
-            <div class="test-overall-score">7.5</div>
-            <div class="test-overall-label">Overall Band Score</div>
-          </div>
-          <div class="test-scores-grid">
-            <div class="test-score-item">
-              <span class="test-score-value">7.5</span>
-              <span class="test-score-label">Listening</span>
-            </div>
-            <div class="test-score-item">
-              <span class="test-score-value">8.5</span>
-              <span class="test-score-label">Reading</span>
-            </div>
-            <div class="test-score-item">
-              <span class="test-score-value">7.5</span>
-              <span class="test-score-label">Speaking</span>
-            </div>
-            <div class="test-score-item">
-              <span class="test-score-value">6.0</span>
-              <span class="test-score-label">Writing</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- GRE -->
-        <div class="test-card reveal">
-          <div class="test-card-header">
-            <div>
-              <div><span class="test-brand-logo gre-logo">GRE</span></div>
-              <div class="test-card-name">General Test</div>
-              <div class="test-card-date"><i class="fas fa-calendar-alt"></i> Oct 17, 2024</div>
-            </div>
-            <span class="test-validity">Valid until Oct 2029</span>
-          </div>
-          <div class="test-scores-grid" style="margin-top: 4px;">
-            <div class="test-score-item">
-              <span class="test-score-value">161</span>
-              <span class="test-score-label">Quant</span>
-              <span class="test-score-pct">57th %ile</span>
-            </div>
-            <div class="test-score-item">
-              <span class="test-score-value">149</span>
-              <span class="test-score-label">Verbal</span>
-              <span class="test-score-pct">34th %ile</span>
-            </div>
-            <div class="test-score-item">
-              <span class="test-score-value">3.5</span>
-              <span class="test-score-label">Writing</span>
-              <span class="test-score-pct">41st %ile</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="publications" class="section reveal">
-      <h2>Publications</h2>
-      <p>
-        Co-author of <em>"Privilege: A Mobile App for Transport Safety &amp; Emergency Assistance"</em>, presented at <strong>ICDECS 2024</strong>, Bangalore, India.<br />
-        <a href="https://doi.org/10.1109/ICDECS59733.2023.10503104" target="_blank">Read the paper &rarr;</a>
-      </p>
+      <p class="contact-location"><i class="fas fa-location-dot"></i> Dublin, Ireland</p>
     </section>
 
     <section class="section cert-teaser reveal">
@@ -478,7 +306,16 @@
       <a href="books.html" class="view-all-btn">View All Favourite Books &rarr;</a>
     </section>
 
+    <p class="societies-line reveal">
+      Also an active member of UCD's <strong>Film Society</strong>, <strong>Electrical &amp; Electronic Engineering Society</strong>, <strong>Japan Society</strong>, and <strong>International Student Society</strong>.
+    </p>
+
     <footer>
+      <p class="footer-links">
+        <a href="certificates.html">Certificates</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="books.html">Favourite Books</a>
+      </p>
       <p>&copy; 2026 Uchhas Dewan. All rights reserved.</p>
     </footer>
 
